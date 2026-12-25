@@ -5,20 +5,25 @@ description: Datos reales y estructurados del perfil profesional del candidato (
 
 # Perfil Profesional del Candidato
 
-Esta skill contiene la información real y verificada del candidato (estudiante de 9.° ciclo de Ingeniería de Software, orientado al sector bancario). Úsala como **fuente única de verdad** al redactar cualquier contenido que hable de él en primera o tercera persona: portafolio, CV, LinkedIn, cover letters, secciones "Sobre mí", etc.
+Esta skill contiene la información real y verificada del candidato (egresado de Ingeniería de Software de la UPC, orientado al sector bancario). Úsala como **fuente única de verdad** al redactar cualquier contenido que hable de él en primera o tercera persona: portafolio, CV, LinkedIn, cover letters, secciones "Sobre mí", etc.
 
 **Regla crítica:** no inventes empresas, cifras, tecnologías o logros que no estén aquí. Si falta un dato para completar algo (ej. un logo, una fecha exacta, un link), pregúntale al usuario en vez de rellenar con contenido genérico.
 
 ## Resumen profesional (versión completa)
 
-> Estudiante de 9.° ciclo de Ingeniería de Software (UPC) y desarrollador Full-Stack con más de 2 años de experiencia en el sector financiero. Persona analítica, proactiva, entusiasta y enfocada en el trabajo en equipo y orientada a resultados.
+> Ingeniero de software (UPC) con más de 2 años de experiencia en el sector financiero y conocimiento del SDLC de inicio a fin. Interesado en especializarse en ciberseguridad, IA y arquitectura de software, con preferencia por banca y fintech. Persona analítica, proactiva, entusiasta y enfocada en el trabajo en equipo y orientada a resultados.
 
-Este es el texto base. Según el contexto, adáptalo de longitud (ver sección "Versiones por contexto" abajo), pero **nunca cambies los hechos** (ciclo, universidad, años de experiencia, sector).
+Este es el texto base. Según el contexto, adáptalo de longitud (ver sección "Versiones por contexto" abajo), pero **nunca cambies los hechos** (condición de egresado, universidad, años de experiencia, sector).
+
+**Rol actual:** Software Engineering Analyst en Credicorp Capital (desde 12/2026). Menciónalo como rol actual, pero **todavía no lo agregues como experiencia profesional** (es un ingreso reciente).
+
+**Posicionamiento:** preséntalo como *Software Engineer / Ingeniero de Software*, nunca sesgado a backend developer.
 
 ## Educación
 
 **Universidad Peruana de Ciencias Aplicadas (UPC)**
-Ingeniería de Software — 9.° ciclo (en curso)
+Ingeniería de Software — Egresado (no es estudiante: nunca lo describas como alumno ni menciones ciclos)
+Mar 2022 – 2026 · Quinto superior de su promoción · Grado de Bachiller en proceso de trámite
 
 ## Experiencia profesional
 
@@ -26,7 +31,7 @@ Ver el detalle completo, bullets y logros cuantificados en `references/experienc
 
 | Empresa | Rol | Periodo | Cliente/Contexto |
 |---|---|---|---|
-| Western Union (asignado por ITSIGHT Consulting) | Ingeniero de Software Junior | 02/2025 – Actualidad | Mostrar Western Union como empresa principal |
+| Western Union (asignado por ITSIGHT Consulting) | Ingeniero de Software Junior | 02/2025 – 11/2026 | Mostrar Western Union como empresa principal |
 | HiperFast SAC | FullStack Developer | 07/2024 – 01/2025 | Sistemas propios de la empresa |
 
 **Stack técnico evidenciado en la experiencia:** C#, ASP.NET Core, .NET Core, React, Vue.js, SQL Server, MySQL, Docker, JWT, OKTA, CyberArk, APIs RESTful, Checkmarx, OWASP Top 10.
@@ -37,14 +42,14 @@ Genera la versión adecuada según dónde se use el contenido. No mezcles longit
 
 ### 1. Hero de portafolio / tagline (1 línea, ~12-15 palabras)
 Extrae solo lo esencial: rol + especialización + sector.
-> Ejemplo: "Desarrollador Full-Stack especializado en soluciones para el sector financiero."
+> Ejemplo: "Ingeniero de software para banca y fintech, de los requerimientos al despliegue."
 
 ### 2. Sección "Sobre mí" de portafolio (párrafo corto, 3-4 líneas)
 Usa el resumen profesional completo tal cual está arriba, opcionalmente fusionado con 1 logro destacado de `references/experiencia-detallada.md` (ej. la reducción del tiempo de transferencias).
 
 ### 3. LinkedIn headline (≤220 caracteres)
 Combina rol + tecnologías clave + sector, sin verbos en primera persona.
-> Ejemplo: "Full-Stack Developer | C# · .NET Core · React | Sector Financiero | Estudiante de Ing. de Software - UPC"
+> Ejemplo: "Software Engineer | C# · .NET Core · React | Sector Financiero | Ing. de Software - UPC"
 
 ### 4. CV / PDF (versión completa)
 Usa el resumen profesional completo + toda la experiencia detallada de `references/experiencia-detallada.md` con bullets y logros tal como están, respetando el formato de logros separados de responsabilidades.

@@ -5,7 +5,7 @@ Fuente de verdad para toda redacción de experiencia laboral. Copiar/adaptar bul
 ---
 
 ## Ingeniero de Software Junior
-**Western Union** (asignado por ITSIGHT Consulting) | 02/2025 – Actualidad
+**Western Union** (asignado por ITSIGHT Consulting) | 02/2025 – 11/2026
 
 ### Responsabilidades
 - Desarrollé, migré y mantuve 4 aplicaciones web usando C#, ASP.NET Core, React y SQL Server.
