@@ -3,7 +3,7 @@ export const experiencesEn = [
         title: "Junior Software Engineer",
         company: "Western Union (assigned through ITSIGHT Consulting)",
         location: "Lima, Peru",
-        date: "Feb 2025 - Present",
+        date: "Feb 2025 - Nov 2026",
         tags: ["C#", "ASP.NET Core (.NET 8)", "SQL Server", "SSIS", "Azure", "Okta", "CyberArk", "RBAC", "Checkmarx", "Hexagonal Architecture"],
         responsibilities: [
             "Design and development of REST APIs in ASP.NET Core (.NET 8) using Hexagonal, MVC and layered architecture.",

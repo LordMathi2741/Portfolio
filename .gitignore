@@ -1,6 +1,7 @@
 # build output
 dist/
 cv/
+.playwright-mcp/
 .gitkeep
 # generated types
 .astro/
