@@ -1,6 +1,7 @@
 // `key` apunta a la traducción del título del grupo en src/i18n/ui.ts;
 // los ítems que cambian según idioma se escriben como { es, en }
 export const stack = [
+    { key: "stack.lifecycle", items: [{ es: "Requerimientos", en: "Requirements" }, { es: "Arquitectura y diseño", en: "Architecture & design" }, { es: "Desarrollo", en: "Development" }, { es: "Pruebas", en: "Testing" }, { es: "Seguridad", en: "Security" }, { es: "Despliegue", en: "Deployment" }, { es: "Monitoreo y mantenimiento", en: "Monitoring & maintenance" }] },
     { key: "stack.backend", items: ["C#", ".NET Core / ASP.NET Core", ".NET Framework", "APIs REST", "Python (Flask)", "Node.js", "xUnit", "NUnit"] },
     { key: "stack.architecture", items: ["Hexagonal", { es: "Microservicios", en: "Microservices" }, { es: "Por capas", en: "Layered" }, "MVC", { es: "Monolito Modular", en: "Modular Monolith" }, "DDD", "SOLID", "Clean Code"] },
     { key: "stack.cloud", items: ["Blob Storage", "Key Vault", "App Service", "Azure Database for MySQL", "Functions", "Container Apps", "Azure SQL"] },
